@@ -2,6 +2,10 @@ name: Test
 
 on: [push, pull_request]
 
+# environment variables
+env:
+  CI: true
+
 jobs:
   test:
     name: RSpec
