@@ -9,7 +9,7 @@ AllCops:
     - "tmp/**/*"
     - "vendor/**/*"
   NewCops: disable
-  TargetRubyVersion: 2.5
+  TargetRubyVersion: 2.7
 
 Metrics/BlockLength:
   Exclude:

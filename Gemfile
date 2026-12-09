@@ -3,8 +3,6 @@ source 'https://rubygems.org'
 gemspec
 
 group :development do
-  gem 'concurrent-ruby', '1.3.4' # Tests fail with 1.3.5 on Ruby 2.5
-  gem 'loofah', '~> 2.24.0'
   gem 'railties'
   gem 'rubocop', require: false
   gem 'rubocop-performance', require: false
