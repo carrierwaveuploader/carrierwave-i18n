@@ -1,5 +1,4 @@
-require 'bundler'
+require 'i18n-spec'
 
-Bundler.require :development
-
-Dir[File.expand_path('support/**/*.rb', __dir__)].sort.each { |f| require f }
+# Require all files in spec/support
+Dir["#{File.dirname(__FILE__)}/support/**/*.rb"].sort.each { |f| require f }
